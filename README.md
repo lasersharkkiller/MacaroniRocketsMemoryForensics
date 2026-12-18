@@ -3,7 +3,7 @@
 A standalone Windows memory forensics and injection-detection tool. No driver, no installer, no
 runtime dependencies: one signed executable.
 
-Built by a Norton.
+Built by a Norton, and free as America. 
 
 ## What it does
 
