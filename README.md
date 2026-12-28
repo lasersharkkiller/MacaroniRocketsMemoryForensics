@@ -5,6 +5,10 @@ runtime dependencies: one signed executable.
 
 Built by a Norton, and free as America. 
 
+<img src="assets/nvidia-inception-program-badge-rgb-for-screen.png" alt="NVIDIA Inception Program" height="56">
+
+Macaroni Rockets LLC is a member of NVIDIA Inception and of the Microsoft AI Cloud Partner Program.
+
 ## What it does
 
 It sweeps running processes for in-memory tampering and, when it finds something, writes a
