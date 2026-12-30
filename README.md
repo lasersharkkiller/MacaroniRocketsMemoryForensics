@@ -5,6 +5,8 @@ runtime dependencies: one signed executable.
 
 Built by a Norton, and free as America. 
 
+<a href="https://www.kickstarter.com/projects/free-edr/cybersecurity-for-everyone-beyond-the-snapshot"><kbd>&nbsp;<img src="https://macaronirockets.com/assets/img/kickstarter/kickstarter-logo-k-green.png" alt="" height="20" align="absmiddle">&nbsp; <strong>Support Us on Kickstarter</strong>&nbsp;</kbd></a>
+
 <img src="assets/nvidia-inception-program-badge-rgb-for-screen.png" alt="NVIDIA Inception Program" height="56">
 
 Macaroni Rockets LLC is a member of NVIDIA Inception and of the Microsoft AI Cloud Partner Program.
