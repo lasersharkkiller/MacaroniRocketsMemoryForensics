@@ -9,10 +9,6 @@ Built by a Norton, and free as America.
 
 Macaroni Rockets LLC is a member of NVIDIA Inception and of the Microsoft AI Cloud Partner Program.
 
-<p>
-  <a href="https://www.kickstarter.com/projects/free-edr/cybersecurity-for-everyone-beyond-the-snapshot"><img src="https://macaronirockets.com/assets/img/kickstarter/kickstarter-logo-k-green.png" alt="" height="22" align="absmiddle"> <strong>Support Us on Kickstarter</strong></a>
-</p>
-
 ## What it does
 
 It sweeps running processes for in-memory tampering and, when it finds something, writes a
